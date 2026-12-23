@@ -1,0 +1,10 @@
+ProductID,Product,Category,UnitPrice,UnitCost
+P01,Laptop Stand,Technology,1200,800
+P02,Wireless Mouse,Technology,700,450
+P03,Keyboard,Technology,1500,1050
+P04,Office Chair,Furniture,6500,5100
+P05,Desk,Furniture,9000,7600
+P06,Bookcase,Furniture,4800,4100
+P07,Notebook Pack,Office Supplies,300,170
+P08,Pen Set,Office Supplies,250,140
+P09,Stapler,Office Supplies,180,110

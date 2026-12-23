@@ -1,0 +1,361 @@
+OrderID,OrderDate,Region,Segment,ProductID,Quantity,UnitPrice,Discount,Sales,Product,Category,UnitCost,Profit,Month
+ORD1001,2026-01-13,South,Home Office,P01,6,1200,0.1,6480.0,Laptop Stand,Technology,800,1680.0,Jan
+ORD1002,2026-01-03,East,Home Office,P01,5,1200,0.0,6000.0,Laptop Stand,Technology,800,2000.0,Jan
+ORD1003,2026-01-23,East,Consumer,P07,6,300,0.1,1620.0,Notebook Pack,Office Supplies,170,600.0,Jan
+ORD1004,2026-01-11,North,Home Office,P08,4,250,0.1,900.0,Pen Set,Office Supplies,140,340.0,Jan
+ORD1005,2026-01-24,East,Corporate,P08,5,250,0.05,1187.5,Pen Set,Office Supplies,140,487.5,Jan
+ORD1006,2026-01-16,West,Consumer,P05,2,9000,0.0,18000.0,Desk,Furniture,7600,2800.0,Jan
+ORD1007,2026-01-18,North,Home Office,P08,6,250,0.05,1425.0,Pen Set,Office Supplies,140,585.0,Jan
+ORD1008,2026-01-28,South,Home Office,P07,3,300,0.0,900.0,Notebook Pack,Office Supplies,170,390.0,Jan
+ORD1009,2026-01-06,South,Corporate,P07,6,300,0.2,1440.0,Notebook Pack,Office Supplies,170,420.0,Jan
+ORD1010,2026-01-05,East,Home Office,P05,1,9000,0.1,8100.0,Desk,Furniture,7600,500.0,Jan
+ORD1011,2026-01-28,South,Consumer,P09,6,180,0.0,1026.0,Stapler,Office Supplies,110,366.0,Jan
+ORD1012,2026-01-14,West,Consumer,P09,3,180,0.0,540.0,Stapler,Office Supplies,110,210.0,Jan
+ORD1013,2026-01-14,South,Consumer,P05,1,9000,0.1,8100.0,Desk,Furniture,7600,500.0,Jan
+ORD1014,2026-01-13,Unknown,Home Office,P06,5,4800,0.2,19200.0,Bookcase,Furniture,4100,-1300.0,Jan
+ORD1015,2026-01-09,West,Home Office,P06,5,4800,0.0,24000.0,Bookcase,Furniture,4100,3500.0,Jan
+ORD1016,2026-01-11,Unknown,Consumer,P04,6,6500,0.2,31200.0,Office Chair,Furniture,5100,600.0,Jan
+ORD1017,2026-01-04,West,Consumer,P03,5,1500,0.1,6750.0,Keyboard,Technology,1050,1500.0,Jan
+ORD1018,2026-01-23,West,Corporate,P08,1,250,0.2,200.0,Pen Set,Office Supplies,140,60.0,Jan
+ORD1019,2026-01-22,East,Corporate,P05,5,9000,0.05,42750.0,Desk,Furniture,7600,4750.0,Jan
+ORD1020,2026-01-04,North,Consumer,P05,4,9000,0.0,36000.0,Desk,Furniture,7600,5600.0,Jan
+ORD1021,2026-01-14,West,Corporate,P04,5,6500,0.1,29250.0,Office Chair,Furniture,5100,3750.0,Jan
+ORD1022,2026-01-18,East,Corporate,P01,6,1200,0.1,6480.0,Laptop Stand,Technology,800,1680.0,Jan
+ORD1023,2026-01-09,East,Consumer,P01,4,1200,0.2,3840.0,Laptop Stand,Technology,800,640.0,Jan
+ORD1024,2026-01-07,South,Corporate,P04,4,6500,0.2,20800.0,Office Chair,Furniture,5100,400.0,Jan
+ORD1025,2026-01-07,West,Consumer,P09,6,180,0.0,1080.0,Stapler,Office Supplies,110,420.0,Jan
+ORD1026,2026-01-09,South,Corporate,P08,2,250,0.2,400.0,Pen Set,Office Supplies,140,120.0,Jan
+ORD1027,2026-01-22,West,Corporate,P02,4,700,0.1,2520.0,Wireless Mouse,Technology,450,720.0,Jan
+ORD1028,2026-01-23,South,Consumer,P04,3,6500,0.05,18525.0,Office Chair,Furniture,5100,3225.0,Jan
+ORD1029,2026-01-03,West,Home Office,P04,1,6500,0.0,6500.0,Office Chair,Furniture,5100,1400.0,Jan
+ORD1030,2026-01-05,West,Corporate,P07,4,300,0.1,1080.0,Notebook Pack,Office Supplies,170,400.0,Jan
+ORD1031,2026-01-20,South,Corporate,P09,2,180,0.05,342.0,Stapler,Office Supplies,110,122.0,Jan
+ORD1032,2026-01-09,East,Corporate,P02,3,700,0.0,2100.0,Wireless Mouse,Technology,450,750.0,Jan
+ORD1033,2026-01-03,South,Consumer,P06,3,4800,0.2,11520.0,Bookcase,Furniture,4100,-780.0,Jan
+ORD1034,2026-01-26,South,Home Office,P04,7,6500,0.05,43225.0,Office Chair,Furniture,5100,7525.0,Jan
+ORD1035,2026-01-28,South,Home Office,P05,2,9000,0.2,14400.0,Desk,Furniture,7600,-800.0,Jan
+ORD1036,2026-01-13,East,Consumer,P03,6,1500,0.2,7200.0,Keyboard,Technology,1050,900.0,Jan
+ORD1037,2026-01-26,North,Corporate,P01,1,1200,0.05,1140.0,Laptop Stand,Technology,800,340.0,Jan
+ORD1038,2026-01-09,West,Corporate,P07,2,300,0.1,540.0,Notebook Pack,Office Supplies,170,200.0,Jan
+ORD1039,2026-01-24,North,Home Office,P05,2,9000,0.05,17100.0,Desk,Furniture,7600,1900.0,Jan
+ORD1040,2026-01-13,South,Corporate,P05,6,9000,0.1,48600.0,Desk,Furniture,7600,3000.0,Jan
+ORD1041,2026-01-19,East,Consumer,P02,5,700,0.0,3500.0,Wireless Mouse,Technology,450,1250.0,Jan
+ORD1042,2026-01-02,North,Corporate,P07,3,300,0.2,720.0,Notebook Pack,Office Supplies,170,210.0,Jan
+ORD1043,2026-01-05,East,Consumer,P02,3,700,0.1,1890.0,Wireless Mouse,Technology,450,540.0,Jan
+ORD1044,2026-01-05,South,Home Office,P02,5,700,0.2,2800.0,Wireless Mouse,Technology,450,550.0,Jan
+ORD1045,2026-01-10,East,Corporate,P09,5,180,0.05,855.0,Stapler,Office Supplies,110,305.0,Jan
+ORD1046,2026-01-27,South,Corporate,P03,1,1500,0.0,1500.0,Keyboard,Technology,1050,450.0,Jan
+ORD1047,2026-01-03,South,Corporate,P05,6,9000,0.0,54000.0,Desk,Furniture,7600,8400.0,Jan
+ORD1048,2026-01-27,North,Corporate,P07,4,300,0.05,1140.0,Notebook Pack,Office Supplies,170,460.0,Jan
+ORD1049,2026-01-08,West,Consumer,P05,4,9000,0.2,28800.0,Desk,Furniture,7600,-1600.0,Jan
+ORD1050,2026-01-13,South,Consumer,P05,4,9000,0.2,28800.0,Desk,Furniture,7600,-1600.0,Jan
+ORD1051,2026-01-26,East,Consumer,P04,6,6500,0.0,39000.0,Office Chair,Furniture,5100,8400.0,Jan
+ORD1052,2026-01-04,East,Home Office,P03,4,1500,0.05,5700.0,Keyboard,Technology,1050,1500.0,Jan
+ORD1053,2026-01-19,East,Home Office,P02,2,700,0.0,1400.0,Wireless Mouse,Technology,450,500.0,Jan
+ORD1054,2026-01-04,East,Home Office,P09,6,180,0.05,1026.0,Stapler,Office Supplies,110,366.0,Jan
+ORD1055,2026-01-02,North,Corporate,P09,2,180,0.0,360.0,Stapler,Office Supplies,110,140.0,Jan
+ORD1056,2026-01-24,South,Home Office,P05,3,9000,0.05,25650.0,Desk,Furniture,7600,2850.0,Jan
+ORD1057,2026-01-27,East,Consumer,P09,3,180,0.0,540.0,Stapler,Office Supplies,110,210.0,Jan
+ORD1058,2026-01-08,West,Home Office,P06,4,4800,0.2,15360.0,Bookcase,Furniture,4100,-1040.0,Jan
+ORD1059,2026-01-02,South,Corporate,P02,2,700,0.1,1260.0,Wireless Mouse,Technology,450,360.0,Jan
+ORD1060,2026-01-25,North,Home Office,P09,7,180,0.0,1260.0,Stapler,Office Supplies,110,490.0,Jan
+ORD1061,2026-01-26,North,Corporate,P08,7,250,0.0,1750.0,Pen Set,Office Supplies,140,770.0,Jan
+ORD1062,2026-01-22,South,Corporate,P05,3,9000,0.0,27000.0,Desk,Furniture,7600,4200.0,Jan
+ORD1063,2026-01-03,East,Home Office,P04,3,6500,0.2,15600.0,Office Chair,Furniture,5100,300.0,Jan
+ORD1064,2026-01-27,West,Consumer,P04,2,6500,0.0,13000.0,Office Chair,Furniture,5100,2800.0,Jan
+ORD1065,2026-01-24,West,Consumer,P01,1,1200,0.0,1200.0,Laptop Stand,Technology,800,400.0,Jan
+ORD1066,2026-01-17,East,Home Office,P07,2,300,0.05,570.0,Notebook Pack,Office Supplies,170,230.0,Jan
+ORD1067,2026-01-09,West,Home Office,P01,2,1200,0.05,2280.0,Laptop Stand,Technology,800,680.0,Jan
+ORD1068,2026-01-15,South,Consumer,P03,7,1500,0.05,9975.0,Keyboard,Technology,1050,2625.0,Jan
+ORD1069,2026-01-07,South,Consumer,P09,1,180,0.0,180.0,Stapler,Office Supplies,110,70.0,Jan
+ORD1070,2026-01-04,South,Corporate,P01,5,1200,0.2,4800.0,Laptop Stand,Technology,800,800.0,Jan
+ORD1071,2026-01-17,South,Consumer,P09,5,180,0.2,720.0,Stapler,Office Supplies,110,170.0,Jan
+ORD1072,2026-01-21,North,Home Office,P08,6,250,0.0,1500.0,Pen Set,Office Supplies,140,660.0,Jan
+ORD1073,2026-01-04,East,Home Office,P08,1,250,0.05,237.5,Pen Set,Office Supplies,140,97.5,Jan
+ORD1074,2026-01-09,North,Corporate,P01,3,1200,0.2,2880.0,Laptop Stand,Technology,800,480.0,Jan
+ORD1075,2026-01-27,East,Consumer,P05,5,9000,0.05,42750.0,Desk,Furniture,7600,4750.0,Jan
+ORD1076,2026-01-01,East,Corporate,P09,7,180,0.05,1197.0,Stapler,Office Supplies,110,427.0,Jan
+ORD1077,2026-01-03,East,Consumer,P02,5,700,0.2,2800.0,Wireless Mouse,Technology,450,550.0,Jan
+ORD1078,2026-01-28,North,Corporate,P07,3,300,0.0,900.0,Notebook Pack,Office Supplies,170,390.0,Jan
+ORD1079,2026-01-23,South,Corporate,P02,7,700,0.1,4410.0,Wireless Mouse,Technology,450,1260.0,Jan
+ORD1080,2026-01-01,East,Consumer,P06,6,4800,0.2,23040.0,Bookcase,Furniture,4100,-1560.0,Jan
+ORD1081,2026-01-23,South,Consumer,P03,6,1500,0.05,8550.0,Keyboard,Technology,1050,2250.0,Jan
+ORD1082,2026-01-17,West,Home Office,P04,4,6500,0.2,20800.0,Office Chair,Furniture,5100,400.0,Jan
+ORD1083,2026-01-12,North,Corporate,P07,5,300,0.05,1425.0,Notebook Pack,Office Supplies,170,575.0,Jan
+ORD1084,2026-01-19,West,Home Office,P09,3,180,0.0,540.0,Stapler,Office Supplies,110,210.0,Jan
+ORD1085,2026-01-07,South,Consumer,P03,4,1500,0.1,5400.0,Keyboard,Technology,1050,1200.0,Jan
+ORD1086,2026-01-23,West,Consumer,P09,6,180,0.2,864.0,Stapler,Office Supplies,110,204.0,Jan
+ORD1087,2026-01-17,Unknown,Consumer,P08,1,250,0.05,237.5,Pen Set,Office Supplies,140,97.5,Jan
+ORD1088,2026-01-09,West,Consumer,P02,6,700,0.05,3990.0,Wireless Mouse,Technology,450,1290.0,Jan
+ORD1089,2026-01-05,North,Consumer,P09,7,180,0.0,1134.0,Stapler,Office Supplies,110,364.0,Jan
+ORD1090,2026-01-04,East,Consumer,P06,2,4800,0.05,9120.0,Bookcase,Furniture,4100,920.0,Jan
+ORD1091,2026-01-05,West,Consumer,P07,1,300,0.0,300.0,Notebook Pack,Office Supplies,170,130.0,Jan
+ORD1092,2026-01-20,West,Corporate,P04,5,6500,0.1,29250.0,Office Chair,Furniture,5100,3750.0,Jan
+ORD1093,2026-01-15,East,Home Office,P08,3,250,0.2,600.0,Pen Set,Office Supplies,140,180.0,Jan
+ORD1094,2026-01-02,South,Consumer,P08,6,250,0.1,1350.0,Pen Set,Office Supplies,140,510.0,Jan
+ORD1095,2026-01-07,East,Corporate,P09,2,180,0.0,360.0,Stapler,Office Supplies,110,140.0,Jan
+ORD1096,2026-01-02,North,Corporate,P09,3,180,0.05,513.0,Stapler,Office Supplies,110,183.0,Jan
+ORD1097,2026-01-03,North,Home Office,P09,4,180,0.2,576.0,Stapler,Office Supplies,110,136.0,Jan
+ORD1098,2026-01-26,East,Consumer,P01,1,1200,0.05,1140.0,Laptop Stand,Technology,800,340.0,Jan
+ORD1099,2026-01-26,North,Home Office,P08,6,250,0.2,1200.0,Pen Set,Office Supplies,140,360.0,Jan
+ORD1100,2026-01-22,East,Corporate,P03,6,1500,0.1,8100.0,Keyboard,Technology,1050,1800.0,Jan
+ORD1101,2026-01-04,West,Corporate,P06,6,4800,0.1,25920.0,Bookcase,Furniture,4100,1320.0,Jan
+ORD1102,2026-01-25,West,Corporate,P03,4,1500,0.2,4800.0,Keyboard,Technology,1050,600.0,Jan
+ORD1103,2026-01-18,Unknown,Consumer,P08,3,250,0.1,675.0,Pen Set,Office Supplies,140,255.0,Jan
+ORD1104,2026-01-14,North,Corporate,P01,1,1200,0.05,1140.0,Laptop Stand,Technology,800,340.0,Jan
+ORD1105,2026-01-11,East,Corporate,P06,2,4800,0.05,9120.0,Bookcase,Furniture,4100,920.0,Jan
+ORD1106,2026-01-11,North,Home Office,P07,3,300,0.05,855.0,Notebook Pack,Office Supplies,170,345.0,Jan
+ORD1107,2026-01-27,East,Home Office,P03,3,1500,0.2,3600.0,Keyboard,Technology,1050,450.0,Jan
+ORD1108,2026-01-10,South,Corporate,P08,4,250,0.2,800.0,Pen Set,Office Supplies,140,240.0,Jan
+ORD1109,2026-01-19,North,Home Office,P09,6,180,0.05,1026.0,Stapler,Office Supplies,110,366.0,Jan
+ORD1110,2026-01-18,North,Consumer,P05,4,9000,0.2,28800.0,Desk,Furniture,7600,-1600.0,Jan
+ORD1111,2026-01-06,East,Home Office,P02,6,700,0.0,4200.0,Wireless Mouse,Technology,450,1500.0,Jan
+ORD1112,2026-01-04,West,Corporate,P05,7,9000,0.2,50400.0,Desk,Furniture,7600,-2800.0,Jan
+ORD1113,2026-01-21,East,Consumer,P06,1,4800,0.1,4320.0,Bookcase,Furniture,4100,220.0,Jan
+ORD1114,2026-01-04,West,Home Office,P05,7,9000,0.0,56700.0,Desk,Furniture,7600,3500.0,Jan
+ORD1115,2026-01-17,South,Home Office,P02,6,700,0.05,3990.0,Wireless Mouse,Technology,450,1290.0,Jan
+ORD1116,2026-01-27,North,Consumer,P09,6,180,0.2,864.0,Stapler,Office Supplies,110,204.0,Jan
+ORD1117,2026-01-03,East,Corporate,P07,5,300,0.0,1500.0,Notebook Pack,Office Supplies,170,650.0,Jan
+ORD1118,2026-01-16,North,Corporate,P02,2,700,0.0,1400.0,Wireless Mouse,Technology,450,500.0,Jan
+ORD1119,2026-01-15,East,Home Office,P05,4,9000,0.1,32400.0,Desk,Furniture,7600,2000.0,Jan
+ORD1120,2026-01-14,North,Corporate,P09,6,180,0.1,972.0,Stapler,Office Supplies,110,312.0,Jan
+ORD1121,2026-02-15,South,Consumer,P03,6,1500,0.05,8550.0,Keyboard,Technology,1050,2250.0,Feb
+ORD1122,2026-02-03,West,Corporate,P02,7,700,0.0,4900.0,Wireless Mouse,Technology,450,1750.0,Feb
+ORD1123,2026-02-04,East,Consumer,P04,6,6500,0.05,37050.0,Office Chair,Furniture,5100,6450.0,Feb
+ORD1124,2026-02-11,West,Corporate,P05,7,9000,0.2,50400.0,Desk,Furniture,7600,-2800.0,Feb
+ORD1125,2026-02-19,West,Consumer,P05,1,9000,0.05,8550.0,Desk,Furniture,7600,950.0,Feb
+ORD1126,2026-02-12,North,Consumer,P07,6,300,0.0,1440.0,Notebook Pack,Office Supplies,170,420.0,Feb
+ORD1127,2026-02-04,North,Corporate,P08,7,250,0.0,1575.0,Pen Set,Office Supplies,140,595.0,Feb
+ORD1128,2026-02-16,North,Consumer,P06,1,4800,0.1,4320.0,Bookcase,Furniture,4100,220.0,Feb
+ORD1129,2026-02-13,South,Home Office,P05,6,9000,0.2,43200.0,Desk,Furniture,7600,-2400.0,Feb
+ORD1130,2026-02-01,South,Corporate,P05,3,9000,0.05,25650.0,Desk,Furniture,7600,2850.0,Feb
+ORD1131,2026-02-16,North,Corporate,P09,6,180,0.2,864.0,Stapler,Office Supplies,110,204.0,Feb
+ORD1132,2026-02-20,South,Home Office,P09,1,180,0.2,144.0,Stapler,Office Supplies,110,34.0,Feb
+ORD1133,2026-02-19,West,Consumer,P08,1,250,0.0,250.0,Pen Set,Office Supplies,140,110.0,Feb
+ORD1134,2026-02-18,North,Home Office,P06,1,4800,0.1,4320.0,Bookcase,Furniture,4100,220.0,Feb
+ORD1135,2026-02-07,North,Corporate,P09,7,180,0.0,1260.0,Stapler,Office Supplies,110,490.0,Feb
+ORD1136,2026-02-23,North,Consumer,P02,6,700,0.2,3360.0,Wireless Mouse,Technology,450,660.0,Feb
+ORD1137,2026-02-26,North,Consumer,P09,3,180,0.1,486.0,Stapler,Office Supplies,110,156.0,Feb
+ORD1138,2026-02-23,East,Home Office,P01,2,1200,0.0,2400.0,Laptop Stand,Technology,800,800.0,Feb
+ORD1139,2026-02-09,West,Consumer,P08,7,250,0.0,1750.0,Pen Set,Office Supplies,140,770.0,Feb
+ORD1140,2026-02-28,West,Consumer,P01,5,1200,0.2,4800.0,Laptop Stand,Technology,800,800.0,Feb
+ORD1141,2026-02-23,West,Corporate,P07,6,300,0.1,1620.0,Notebook Pack,Office Supplies,170,600.0,Feb
+ORD1142,2026-02-04,North,Home Office,P01,4,1200,0.0,4800.0,Laptop Stand,Technology,800,1600.0,Feb
+ORD1143,2026-02-16,East,Consumer,P05,4,9000,0.1,32400.0,Desk,Furniture,7600,2000.0,Feb
+ORD1144,2026-02-23,East,Consumer,P08,4,250,0.0,1000.0,Pen Set,Office Supplies,140,440.0,Feb
+ORD1145,2026-02-03,Unknown,Corporate,P02,1,700,0.05,665.0,Wireless Mouse,Technology,450,215.0,Feb
+ORD1146,2026-02-15,North,Consumer,P09,6,180,0.1,972.0,Stapler,Office Supplies,110,312.0,Feb
+ORD1147,2026-02-07,West,Corporate,P06,1,4800,0.0,4800.0,Bookcase,Furniture,4100,700.0,Feb
+ORD1148,2026-02-11,North,Home Office,P07,3,300,0.0,900.0,Notebook Pack,Office Supplies,170,390.0,Feb
+ORD1149,2026-02-17,South,Corporate,P02,3,700,0.2,1680.0,Wireless Mouse,Technology,450,330.0,Feb
+ORD1150,2026-02-25,East,Corporate,P08,2,250,0.1,450.0,Pen Set,Office Supplies,140,170.0,Feb
+ORD1151,2026-02-16,South,Corporate,P02,2,700,0.2,1120.0,Wireless Mouse,Technology,450,220.0,Feb
+ORD1152,2026-02-08,East,Corporate,P06,4,4800,0.1,17280.0,Bookcase,Furniture,4100,880.0,Feb
+ORD1153,2026-02-13,East,Home Office,P09,2,180,0.0,360.0,Stapler,Office Supplies,110,140.0,Feb
+ORD1154,2026-02-04,North,Home Office,P04,7,6500,0.05,43225.0,Office Chair,Furniture,5100,7525.0,Feb
+ORD1155,2026-02-03,South,Corporate,P02,7,700,0.05,4655.0,Wireless Mouse,Technology,450,1505.0,Feb
+ORD1156,2026-02-12,East,Home Office,P04,6,6500,0.1,35100.0,Office Chair,Furniture,5100,4500.0,Feb
+ORD1157,2026-02-24,North,Home Office,P04,2,6500,0.05,12350.0,Office Chair,Furniture,5100,2150.0,Feb
+ORD1158,2026-02-26,North,Consumer,P06,5,4800,0.05,22800.0,Bookcase,Furniture,4100,2300.0,Feb
+ORD1159,2026-02-05,North,Consumer,P04,4,6500,0.05,24700.0,Office Chair,Furniture,5100,4300.0,Feb
+ORD1160,2026-02-17,East,Corporate,P06,3,4800,0.1,12960.0,Bookcase,Furniture,4100,660.0,Feb
+ORD1161,2026-02-18,South,Consumer,P06,5,4800,0.1,21600.0,Bookcase,Furniture,4100,1100.0,Feb
+ORD1162,2026-02-06,South,Corporate,P08,3,250,0.1,675.0,Pen Set,Office Supplies,140,255.0,Feb
+ORD1163,2026-02-27,East,Home Office,P06,4,4800,0.05,18240.0,Bookcase,Furniture,4100,1840.0,Feb
+ORD1164,2026-02-04,Unknown,Home Office,P07,4,300,0.2,960.0,Notebook Pack,Office Supplies,170,280.0,Feb
+ORD1165,2026-02-08,West,Consumer,P05,6,9000,0.1,48600.0,Desk,Furniture,7600,3000.0,Feb
+ORD1166,2026-02-11,South,Consumer,P03,4,1500,0.2,4800.0,Keyboard,Technology,1050,600.0,Feb
+ORD1167,2026-02-25,West,Home Office,P02,1,700,0.0,700.0,Wireless Mouse,Technology,450,250.0,Feb
+ORD1168,2026-02-16,South,Corporate,P01,1,1200,0.05,1140.0,Laptop Stand,Technology,800,340.0,Feb
+ORD1169,2026-02-02,East,Home Office,P02,6,700,0.05,3990.0,Wireless Mouse,Technology,450,1290.0,Feb
+ORD1170,2026-02-20,West,Corporate,P01,4,1200,0.2,3840.0,Laptop Stand,Technology,800,640.0,Feb
+ORD1171,2026-02-07,East,Home Office,P04,5,6500,0.0,32500.0,Office Chair,Furniture,5100,7000.0,Feb
+ORD1172,2026-02-15,West,Consumer,P02,4,700,0.05,2660.0,Wireless Mouse,Technology,450,860.0,Feb
+ORD1173,2026-02-12,South,Home Office,P09,4,180,0.2,576.0,Stapler,Office Supplies,110,136.0,Feb
+ORD1174,2026-02-22,South,Home Office,P07,2,300,0.0,540.0,Notebook Pack,Office Supplies,170,200.0,Feb
+ORD1175,2026-02-19,North,Home Office,P06,3,4800,0.0,14400.0,Bookcase,Furniture,4100,2100.0,Feb
+ORD1176,2026-02-20,North,Corporate,P05,4,9000,0.0,36000.0,Desk,Furniture,7600,5600.0,Feb
+ORD1177,2026-02-27,East,Consumer,P08,7,250,0.2,1400.0,Pen Set,Office Supplies,140,420.0,Feb
+ORD1178,2026-02-19,North,Corporate,P08,6,250,0.2,1200.0,Pen Set,Office Supplies,140,360.0,Feb
+ORD1179,2026-02-10,North,Home Office,P05,6,9000,0.05,51300.0,Desk,Furniture,7600,5700.0,Feb
+ORD1180,2026-02-14,South,Home Office,P07,1,300,0.05,285.0,Notebook Pack,Office Supplies,170,115.0,Feb
+ORD1181,2026-02-07,West,Home Office,P02,3,700,0.0,2100.0,Wireless Mouse,Technology,450,750.0,Feb
+ORD1182,2026-02-06,South,Consumer,P01,5,1200,0.0,6000.0,Laptop Stand,Technology,800,2000.0,Feb
+ORD1183,2026-02-21,South,Consumer,P05,7,9000,0.1,56700.0,Desk,Furniture,7600,3500.0,Feb
+ORD1184,2026-02-24,West,Home Office,P01,2,1200,0.0,2400.0,Laptop Stand,Technology,800,800.0,Feb
+ORD1185,2026-02-12,East,Home Office,P06,4,4800,0.1,17280.0,Bookcase,Furniture,4100,880.0,Feb
+ORD1186,2026-02-21,South,Home Office,P07,5,300,0.0,1500.0,Notebook Pack,Office Supplies,170,650.0,Feb
+ORD1187,2026-02-27,West,Consumer,P05,7,9000,0.05,59850.0,Desk,Furniture,7600,6650.0,Feb
+ORD1188,2026-02-20,West,Corporate,P05,4,9000,0.2,28800.0,Desk,Furniture,7600,-1600.0,Feb
+ORD1189,2026-02-09,East,Consumer,P05,4,9000,0.2,28800.0,Desk,Furniture,7600,-1600.0,Feb
+ORD1190,2026-02-17,South,Home Office,P08,3,250,0.05,712.5,Pen Set,Office Supplies,140,292.5,Feb
+ORD1191,2026-02-01,South,Home Office,P05,4,9000,0.0,36000.0,Desk,Furniture,7600,5600.0,Feb
+ORD1192,2026-02-11,North,Consumer,P09,5,180,0.1,810.0,Stapler,Office Supplies,110,260.0,Feb
+ORD1193,2026-02-08,North,Corporate,P04,3,6500,0.0,19500.0,Office Chair,Furniture,5100,4200.0,Feb
+ORD1194,2026-02-12,South,Consumer,P09,5,180,0.05,855.0,Stapler,Office Supplies,110,305.0,Feb
+ORD1195,2026-02-12,South,Consumer,P06,4,4800,0.0,19200.0,Bookcase,Furniture,4100,2800.0,Feb
+ORD1196,2026-02-20,West,Home Office,P07,4,300,0.1,1080.0,Notebook Pack,Office Supplies,170,400.0,Feb
+ORD1197,2026-02-28,West,Corporate,P06,7,4800,0.05,31920.0,Bookcase,Furniture,4100,3220.0,Feb
+ORD1198,2026-02-08,West,Corporate,P09,4,180,0.1,648.0,Stapler,Office Supplies,110,208.0,Feb
+ORD1199,2026-02-03,North,Corporate,P08,4,250,0.2,800.0,Pen Set,Office Supplies,140,240.0,Feb
+ORD1200,2026-02-19,East,Home Office,P07,6,300,0.05,1710.0,Notebook Pack,Office Supplies,170,690.0,Feb
+ORD1201,2026-02-04,West,Consumer,P06,3,4800,0.2,11520.0,Bookcase,Furniture,4100,-780.0,Feb
+ORD1202,2026-02-28,Unknown,Corporate,P03,6,1500,0.1,8100.0,Keyboard,Technology,1050,1800.0,Feb
+ORD1203,2026-02-09,North,Corporate,P04,1,6500,0.0,6500.0,Office Chair,Furniture,5100,1400.0,Feb
+ORD1204,2026-02-25,West,Home Office,P07,7,300,0.05,1995.0,Notebook Pack,Office Supplies,170,805.0,Feb
+ORD1205,2026-02-07,South,Consumer,P05,3,9000,0.2,21600.0,Desk,Furniture,7600,-1200.0,Feb
+ORD1206,2026-02-07,East,Corporate,P08,5,250,0.0,1250.0,Pen Set,Office Supplies,140,550.0,Feb
+ORD1207,2026-02-13,West,Consumer,P08,2,250,0.2,400.0,Pen Set,Office Supplies,140,120.0,Feb
+ORD1208,2026-02-27,North,Corporate,P01,1,1200,0.05,1140.0,Laptop Stand,Technology,800,340.0,Feb
+ORD1209,2026-02-22,East,Corporate,P01,7,1200,0.1,7560.0,Laptop Stand,Technology,800,1960.0,Feb
+ORD1210,2026-02-21,East,Corporate,P07,1,300,0.2,240.0,Notebook Pack,Office Supplies,170,70.0,Feb
+ORD1211,2026-02-26,North,Consumer,P08,3,250,0.0,750.0,Pen Set,Office Supplies,140,330.0,Feb
+ORD1212,2026-02-13,North,Home Office,P06,2,4800,0.2,7680.0,Bookcase,Furniture,4100,-520.0,Feb
+ORD1213,2026-02-15,North,Home Office,P05,2,9000,0.1,16200.0,Desk,Furniture,7600,1000.0,Feb
+ORD1214,2026-02-18,East,Consumer,P04,5,6500,0.0,26000.0,Office Chair,Furniture,5100,500.0,Feb
+ORD1215,2026-02-15,South,Home Office,P03,3,1500,0.2,3600.0,Keyboard,Technology,1050,450.0,Feb
+ORD1216,2026-02-20,East,Corporate,P08,7,250,0.05,1662.5,Pen Set,Office Supplies,140,682.5,Feb
+ORD1217,2026-02-16,West,Home Office,P04,1,6500,0.05,6175.0,Office Chair,Furniture,5100,1075.0,Feb
+ORD1218,2026-02-19,South,Corporate,P02,5,700,0.0,3500.0,Wireless Mouse,Technology,450,1250.0,Feb
+ORD1219,2026-02-15,West,Corporate,P07,3,300,0.2,720.0,Notebook Pack,Office Supplies,170,210.0,Feb
+ORD1220,2026-02-15,North,Consumer,P03,6,1500,0.05,8550.0,Keyboard,Technology,1050,2250.0,Feb
+ORD1221,2026-02-24,East,Home Office,P06,2,4800,0.2,7680.0,Bookcase,Furniture,4100,-520.0,Feb
+ORD1222,2026-02-14,West,Consumer,P06,1,4800,0.05,4560.0,Bookcase,Furniture,4100,460.0,Feb
+ORD1223,2026-02-03,South,Consumer,P05,3,9000,0.0,27000.0,Desk,Furniture,7600,4200.0,Feb
+ORD1224,2026-02-16,North,Consumer,P01,3,1200,0.0,3600.0,Laptop Stand,Technology,800,1200.0,Feb
+ORD1225,2026-02-25,Unknown,Corporate,P05,7,9000,0.1,56700.0,Desk,Furniture,7600,3500.0,Feb
+ORD1226,2026-02-27,West,Corporate,P04,7,6500,0.2,36400.0,Office Chair,Furniture,5100,700.0,Feb
+ORD1227,2026-02-10,West,Corporate,P05,7,9000,0.05,59850.0,Desk,Furniture,7600,6650.0,Feb
+ORD1228,2026-02-25,West,Consumer,P03,4,1500,0.05,5700.0,Keyboard,Technology,1050,1500.0,Feb
+ORD1229,2026-02-07,East,Corporate,P05,7,9000,0.1,56700.0,Desk,Furniture,7600,3500.0,Feb
+ORD1230,2026-02-24,North,Consumer,P06,1,4800,0.05,4560.0,Bookcase,Furniture,4100,460.0,Feb
+ORD1231,2026-02-10,West,Consumer,P03,2,1500,0.0,3000.0,Keyboard,Technology,1050,900.0,Feb
+ORD1232,2026-02-08,West,Corporate,P03,1,1500,0.1,1350.0,Keyboard,Technology,1050,300.0,Feb
+ORD1233,2026-02-25,South,Home Office,P08,5,250,0.05,1187.5,Pen Set,Office Supplies,140,487.5,Feb
+ORD1234,2026-02-08,West,Home Office,P09,5,180,0.1,810.0,Stapler,Office Supplies,110,260.0,Feb
+ORD1235,2026-02-14,North,Consumer,P09,2,180,0.2,288.0,Stapler,Office Supplies,110,68.0,Feb
+ORD1236,2026-02-12,East,Consumer,P06,3,4800,0.0,14400.0,Bookcase,Furniture,4100,2100.0,Feb
+ORD1237,2026-02-27,South,Consumer,P09,6,180,0.1,972.0,Stapler,Office Supplies,110,312.0,Feb
+ORD1238,2026-02-21,North,Consumer,P01,7,1200,0.2,6720.0,Laptop Stand,Technology,800,1120.0,Feb
+ORD1239,2026-02-17,North,Home Office,P01,1,1200,0.0,1200.0,Laptop Stand,Technology,800,400.0,Feb
+ORD1240,2026-02-23,South,Consumer,P05,2,9000,0.1,16200.0,Desk,Furniture,7600,1000.0,Feb
+ORD1241,2026-03-15,South,Corporate,P02,1,700,0.0,700.0,Wireless Mouse,Technology,450,250.0,Mar
+ORD1242,2026-03-13,East,Home Office,P01,3,1200,0.05,3420.0,Laptop Stand,Technology,800,1020.0,Mar
+ORD1243,2026-03-08,North,Consumer,P05,6,9000,0.1,48600.0,Desk,Furniture,7600,3000.0,Mar
+ORD1244,2026-03-14,West,Home Office,P06,2,4800,0.2,7680.0,Bookcase,Furniture,4100,-520.0,Mar
+ORD1245,2026-03-10,North,Home Office,P04,2,6500,0.1,11700.0,Office Chair,Furniture,5100,1500.0,Mar
+ORD1246,2026-03-13,West,Home Office,P05,1,9000,0.05,8550.0,Desk,Furniture,7600,950.0,Mar
+ORD1247,2026-03-02,South,Consumer,P02,2,700,0.1,1260.0,Wireless Mouse,Technology,450,360.0,Mar
+ORD1248,2026-03-01,West,Consumer,P01,7,1200,0.0,8400.0,Laptop Stand,Technology,800,2800.0,Mar
+ORD1249,2026-03-04,East,Corporate,P08,1,250,0.0,250.0,Pen Set,Office Supplies,140,110.0,Mar
+ORD1250,2026-03-16,North,Corporate,P05,2,9000,0.0,18000.0,Desk,Furniture,7600,2800.0,Mar
+ORD1251,2026-03-01,South,Home Office,P07,6,300,0.05,1710.0,Notebook Pack,Office Supplies,170,690.0,Mar
+ORD1252,2026-03-05,West,Home Office,P05,5,9000,0.05,42750.0,Desk,Furniture,7600,4750.0,Mar
+ORD1253,2026-03-08,North,Home Office,P09,6,180,0.05,1026.0,Stapler,Office Supplies,110,366.0,Mar
+ORD1254,2026-03-17,Unknown,Home Office,P06,4,4800,0.2,15360.0,Bookcase,Furniture,4100,-1040.0,Mar
+ORD1255,2026-03-23,North,Consumer,P01,3,1200,0.0,3240.0,Laptop Stand,Technology,800,840.0,Mar
+ORD1256,2026-03-17,South,Consumer,P05,6,9000,0.0,54000.0,Desk,Furniture,7600,8400.0,Mar
+ORD1257,2026-03-09,West,Consumer,P05,3,9000,0.1,24300.0,Desk,Furniture,7600,1500.0,Mar
+ORD1258,2026-03-10,South,Consumer,P08,1,250,0.1,225.0,Pen Set,Office Supplies,140,85.0,Mar
+ORD1259,2026-03-21,West,Home Office,P07,2,300,0.1,540.0,Notebook Pack,Office Supplies,170,200.0,Mar
+ORD1260,2026-03-09,North,Home Office,P03,6,1500,0.2,7200.0,Keyboard,Technology,1050,900.0,Mar
+ORD1261,2026-03-04,West,Consumer,P02,5,700,0.0,3500.0,Wireless Mouse,Technology,450,1250.0,Mar
+ORD1262,2026-03-05,West,Corporate,P07,5,300,0.0,1500.0,Notebook Pack,Office Supplies,170,650.0,Mar
+ORD1263,2026-03-01,West,Consumer,P02,7,700,0.05,4655.0,Wireless Mouse,Technology,450,1505.0,Mar
+ORD1264,2026-03-17,South,Consumer,P05,7,9000,0.1,56700.0,Desk,Furniture,7600,3500.0,Mar
+ORD1265,2026-03-25,South,Corporate,P06,7,4800,0.0,33600.0,Bookcase,Furniture,4100,4900.0,Mar
+ORD1266,2026-03-08,East,Consumer,P02,5,700,0.0,3500.0,Wireless Mouse,Technology,450,1250.0,Mar
+ORD1267,2026-03-09,South,Corporate,P05,5,9000,0.0,45000.0,Desk,Furniture,7600,7000.0,Mar
+ORD1268,2026-03-01,North,Corporate,P09,6,180,0.0,1080.0,Stapler,Office Supplies,110,420.0,Mar
+ORD1269,2026-03-25,West,Consumer,P02,2,700,0.2,1120.0,Wireless Mouse,Technology,450,220.0,Mar
+ORD1270,2026-03-16,East,Corporate,P06,5,4800,0.0,24000.0,Bookcase,Furniture,4100,3500.0,Mar
+ORD1271,2026-03-21,West,Corporate,P07,5,300,0.1,1350.0,Notebook Pack,Office Supplies,170,500.0,Mar
+ORD1272,2026-03-28,North,Corporate,P03,6,1500,0.1,8100.0,Keyboard,Technology,1050,1800.0,Mar
+ORD1273,2026-03-01,North,Home Office,P09,4,180,0.2,576.0,Stapler,Office Supplies,110,136.0,Mar
+ORD1274,2026-03-12,West,Consumer,P04,4,6500,0.05,24700.0,Office Chair,Furniture,5100,4300.0,Mar
+ORD1275,2026-03-12,North,Home Office,P07,7,300,0.1,1890.0,Notebook Pack,Office Supplies,170,700.0,Mar
+ORD1276,2026-03-27,South,Consumer,P05,2,9000,0.05,17100.0,Desk,Furniture,7600,1900.0,Mar
+ORD1277,2026-03-25,West,Home Office,P07,2,300,0.2,480.0,Notebook Pack,Office Supplies,170,140.0,Mar
+ORD1278,2026-03-14,West,Home Office,P03,2,1500,0.05,2850.0,Keyboard,Technology,1050,750.0,Mar
+ORD1279,2026-03-11,South,Corporate,P06,7,4800,0.1,30240.0,Bookcase,Furniture,4100,1540.0,Mar
+ORD1280,2026-03-21,East,Home Office,P01,6,1200,0.1,6480.0,Laptop Stand,Technology,800,1680.0,Mar
+ORD1281,2026-03-03,West,Home Office,P09,4,180,0.05,684.0,Stapler,Office Supplies,110,244.0,Mar
+ORD1282,2026-03-23,East,Consumer,P07,7,300,0.2,1680.0,Notebook Pack,Office Supplies,170,490.0,Mar
+ORD1283,2026-03-21,South,Consumer,P01,2,1200,0.05,2280.0,Laptop Stand,Technology,800,680.0,Mar
+ORD1284,2026-03-11,West,Home Office,P02,7,700,0.2,3920.0,Wireless Mouse,Technology,450,770.0,Mar
+ORD1285,2026-03-12,East,Consumer,P09,7,180,0.1,1134.0,Stapler,Office Supplies,110,364.0,Mar
+ORD1286,2026-03-17,South,Corporate,P04,5,6500,0.1,29250.0,Office Chair,Furniture,5100,3750.0,Mar
+ORD1287,2026-03-27,East,Corporate,P01,5,1200,0.1,5400.0,Laptop Stand,Technology,800,1400.0,Mar
+ORD1288,2026-03-11,South,Corporate,P01,2,1200,0.05,2280.0,Laptop Stand,Technology,800,680.0,Mar
+ORD1289,2026-03-05,South,Home Office,P07,1,300,0.05,285.0,Notebook Pack,Office Supplies,170,115.0,Mar
+ORD1290,2026-03-27,East,Consumer,P01,3,1200,0.0,3600.0,Laptop Stand,Technology,800,1200.0,Mar
+ORD1291,2026-03-22,East,Home Office,P02,1,700,0.05,665.0,Wireless Mouse,Technology,450,215.0,Mar
+ORD1292,2026-03-06,West,Consumer,P04,2,6500,0.05,12350.0,Office Chair,Furniture,5100,2150.0,Mar
+ORD1293,2026-03-14,South,Consumer,P05,4,9000,0.0,36000.0,Desk,Furniture,7600,5600.0,Mar
+ORD1294,2026-03-14,North,Home Office,P02,1,700,0.0,700.0,Wireless Mouse,Technology,450,250.0,Mar
+ORD1295,2026-03-14,West,Consumer,P03,5,1500,0.1,6750.0,Keyboard,Technology,1050,1500.0,Mar
+ORD1296,2026-03-09,South,Home Office,P03,2,1500,0.0,3000.0,Keyboard,Technology,1050,900.0,Mar
+ORD1297,2026-03-26,North,Home Office,P03,7,1500,0.2,8400.0,Keyboard,Technology,1050,1050.0,Mar
+ORD1298,2026-03-27,East,Consumer,P06,7,4800,0.05,31920.0,Bookcase,Furniture,4100,3220.0,Mar
+ORD1299,2026-03-09,North,Corporate,P04,1,6500,0.2,5200.0,Office Chair,Furniture,5100,100.0,Mar
+ORD1300,2026-03-24,East,Corporate,P04,1,6500,0.2,5200.0,Office Chair,Furniture,5100,100.0,Mar
+ORD1301,2026-03-05,North,Consumer,P04,4,6500,0.1,23400.0,Office Chair,Furniture,5100,3000.0,Mar
+ORD1302,2026-03-24,South,Corporate,P05,2,9000,0.0,18000.0,Desk,Furniture,7600,2800.0,Mar
+ORD1303,2026-03-09,West,Corporate,P05,6,9000,0.1,48600.0,Desk,Furniture,7600,3000.0,Mar
+ORD1304,2026-03-22,North,Home Office,P08,3,250,0.0,750.0,Pen Set,Office Supplies,140,330.0,Mar
+ORD1305,2026-03-27,South,Consumer,P01,2,1200,0.1,2160.0,Laptop Stand,Technology,800,560.0,Mar
+ORD1306,2026-03-03,South,Consumer,P03,7,1500,0.1,9450.0,Keyboard,Technology,1050,2100.0,Mar
+ORD1307,2026-03-06,East,Corporate,P02,6,700,0.1,3780.0,Wireless Mouse,Technology,450,1080.0,Mar
+ORD1308,2026-03-07,West,Home Office,P01,4,1200,0.0,4800.0,Laptop Stand,Technology,800,1600.0,Mar
+ORD1309,2026-03-25,East,Corporate,P02,6,700,0.1,3780.0,Wireless Mouse,Technology,450,1080.0,Mar
+ORD1310,2026-03-07,South,Consumer,P05,4,9000,0.0,32400.0,Desk,Furniture,7600,2000.0,Mar
+ORD1311,2026-03-27,North,Home Office,P03,2,1500,0.0,3000.0,Keyboard,Technology,1050,900.0,Mar
+ORD1312,2026-03-15,South,Corporate,P01,6,1200,0.05,6840.0,Laptop Stand,Technology,800,2040.0,Mar
+ORD1313,2026-03-16,West,Corporate,P05,4,9000,0.05,34200.0,Desk,Furniture,7600,3800.0,Mar
+ORD1314,2026-03-04,North,Home Office,P04,1,6500,0.05,6175.0,Office Chair,Furniture,5100,1075.0,Mar
+ORD1315,2026-03-27,North,Consumer,P01,4,1200,0.2,3840.0,Laptop Stand,Technology,800,640.0,Mar
+ORD1316,2026-03-06,North,Consumer,P04,4,6500,0.2,20800.0,Office Chair,Furniture,5100,400.0,Mar
+ORD1317,2026-03-04,North,Home Office,P08,1,250,0.05,237.5,Pen Set,Office Supplies,140,97.5,Mar
+ORD1318,2026-03-18,North,Corporate,P01,3,1200,0.2,2880.0,Laptop Stand,Technology,800,480.0,Mar
+ORD1319,2026-03-15,East,Consumer,P09,3,180,0.1,486.0,Stapler,Office Supplies,110,156.0,Mar
+ORD1320,2026-03-23,Unknown,Home Office,P08,7,250,0.0,1750.0,Pen Set,Office Supplies,140,770.0,Mar
+ORD1321,2026-03-05,West,Home Office,P04,4,6500,0.2,20800.0,Office Chair,Furniture,5100,400.0,Mar
+ORD1322,2026-03-02,West,Corporate,P07,3,300,0.1,810.0,Notebook Pack,Office Supplies,170,300.0,Mar
+ORD1323,2026-03-18,North,Home Office,P01,6,1200,0.1,6480.0,Laptop Stand,Technology,800,1680.0,Mar
+ORD1324,2026-03-06,North,Home Office,P06,6,4800,0.2,23040.0,Bookcase,Furniture,4100,-1560.0,Mar
+ORD1325,2026-03-18,West,Consumer,P05,4,9000,0.05,34200.0,Desk,Furniture,7600,3800.0,Mar
+ORD1326,2026-03-08,West,Consumer,P05,7,9000,0.05,59850.0,Desk,Furniture,7600,6650.0,Mar
+ORD1327,2026-03-04,South,Consumer,P04,4,6500,0.2,20800.0,Office Chair,Furniture,5100,400.0,Mar
+ORD1328,2026-03-12,North,Home Office,P08,5,250,0.05,1187.5,Pen Set,Office Supplies,140,487.5,Mar
+ORD1329,2026-03-21,Unknown,Corporate,P06,3,4800,0.05,13680.0,Bookcase,Furniture,4100,1380.0,Mar
+ORD1330,2026-03-17,North,Corporate,P03,5,1500,0.1,6750.0,Keyboard,Technology,1050,1500.0,Mar
+ORD1331,2026-03-10,East,Consumer,P06,7,4800,0.1,30240.0,Bookcase,Furniture,4100,1540.0,Mar
+ORD1332,2026-03-24,East,Consumer,P01,5,1200,0.2,4800.0,Laptop Stand,Technology,800,800.0,Mar
+ORD1333,2026-03-25,East,Home Office,P09,4,180,0.05,684.0,Stapler,Office Supplies,110,244.0,Mar
+ORD1334,2026-03-15,West,Corporate,P03,7,1500,0.05,9975.0,Keyboard,Technology,1050,2625.0,Mar
+ORD1335,2026-03-27,East,Corporate,P02,3,700,0.05,1995.0,Wireless Mouse,Technology,450,645.0,Mar
+ORD1336,2026-03-12,West,Corporate,P07,6,300,0.05,1710.0,Notebook Pack,Office Supplies,170,690.0,Mar
+ORD1337,2026-03-15,East,Home Office,P02,6,700,0.1,3780.0,Wireless Mouse,Technology,450,1080.0,Mar
+ORD1338,2026-03-19,South,Corporate,P03,3,1500,0.0,4500.0,Keyboard,Technology,1050,1350.0,Mar
+ORD1339,2026-03-13,South,Consumer,P07,3,300,0.05,855.0,Notebook Pack,Office Supplies,170,345.0,Mar
+ORD1340,2026-03-19,North,Corporate,P08,1,250,0.05,237.5,Pen Set,Office Supplies,140,97.5,Mar
+ORD1341,2026-03-01,West,Consumer,P07,5,300,0.05,1425.0,Notebook Pack,Office Supplies,170,575.0,Mar
+ORD1342,2026-03-22,West,Home Office,P08,2,250,0.0,500.0,Pen Set,Office Supplies,140,220.0,Mar
+ORD1343,2026-03-19,North,Consumer,P07,2,300,0.2,480.0,Notebook Pack,Office Supplies,170,140.0,Mar
+ORD1344,2026-03-04,South,Consumer,P08,2,250,0.2,400.0,Pen Set,Office Supplies,140,120.0,Mar
+ORD1345,2026-03-26,East,Consumer,P03,5,1500,0.2,6000.0,Keyboard,Technology,1050,750.0,Mar
+ORD1346,2026-03-20,West,Home Office,P09,4,180,0.1,648.0,Stapler,Office Supplies,110,208.0,Mar
+ORD1347,2026-03-08,South,Corporate,P06,5,4800,0.1,21600.0,Bookcase,Furniture,4100,1100.0,Mar
+ORD1348,2026-03-28,East,Corporate,P01,3,1200,0.1,3240.0,Laptop Stand,Technology,800,840.0,Mar
+ORD1349,2026-03-01,East,Corporate,P04,5,6500,0.1,29250.0,Office Chair,Furniture,5100,3750.0,Mar
+ORD1350,2026-03-18,South,Corporate,P07,7,300,0.2,1680.0,Notebook Pack,Office Supplies,170,490.0,Mar
+ORD1351,2026-03-24,South,Consumer,P02,7,700,0.2,3920.0,Wireless Mouse,Technology,450,770.0,Mar
+ORD1352,2026-03-14,South,Corporate,P08,4,250,0.1,900.0,Pen Set,Office Supplies,140,340.0,Mar
+ORD1353,2026-03-07,South,Home Office,P08,3,250,0.2,600.0,Pen Set,Office Supplies,140,180.0,Mar
+ORD1354,2026-03-24,West,Home Office,P09,7,180,0.05,1197.0,Stapler,Office Supplies,110,427.0,Mar
+ORD1355,2026-03-22,North,Home Office,P01,6,1200,0.2,5760.0,Laptop Stand,Technology,800,960.0,Mar
+ORD1356,2026-03-13,East,Consumer,P01,4,1200,0.1,4320.0,Laptop Stand,Technology,800,1120.0,Mar
+ORD1357,2026-03-09,Unknown,Consumer,P06,5,4800,0.1,21600.0,Bookcase,Furniture,4100,1100.0,Mar
+ORD1358,2026-03-12,South,Consumer,P05,5,9000,0.05,42750.0,Desk,Furniture,7600,4750.0,Mar
+ORD1359,2026-03-25,East,Consumer,P06,6,4800,0.05,27360.0,Bookcase,Furniture,4100,2760.0,Mar
+ORD1360,2026-03-10,South,Home Office,P04,1,6500,0.0,6500.0,Office Chair,Furniture,5100,1400.0,Mar
